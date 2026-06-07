@@ -1,9 +1,6 @@
-# my-frist-repo
+## What I Learned Today
 
-# My first repository
-A biginner GiftHub project
-created during the workshop.
+I am Currently attending a GitHub Workshop
+Today I Learned About : - Version Control - Creating Repository - The edit-commit-push 
 
-## About me
-my name is **Adhithya**.
-I am learning GitHub
+My GitHub profile : https://github.com/Adhithyaprabhath83
